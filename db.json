@@ -1,0 +1,49 @@
+{
+  "books": [
+    {
+      "isbn": "1234567890",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling"
+    },
+    {
+      "isbn": "0987654321",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien"
+    },
+    {
+      "isbn": "1111111111",
+      "title": "1984",
+      "author": "George Orwell"
+    },
+    {
+      "isbn": "2222222222",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee"
+    },
+    {
+      "isbn": "3333333333",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald"
+    }
+  ],
+  "reviews": [
+    {
+      "isbn": "1234567890",
+      "review": "Amazing read!"
+    },
+    {
+      "isbn": "0987654321",
+      "review": "A timeless classic!"
+    },
+    {
+      "isbn": "1111111111",
+      "review": "Haunting and thought-provoking."
+    }
+  ],
+  "users": [
+    {
+      "username": "newuser",
+      "password": "password123"
+    }
+  ]
+}
